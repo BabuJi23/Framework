@@ -1,0 +1,25 @@
+{
+  "name": "puppeteer-framework",
+  "version": "1.0.0",
+  "description": "Action-based locator automation framework for Puppeteer with HTML reporting",
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:smoke": "jest --runInBand --testPathPattern=smoke",
+    "test:regression": "jest --runInBand --testPathPattern=regression",
+    "bdd": "cucumber-js",
+    "bdd:smoke": "cucumber-js --tags @smoke",
+    "bdd:regression": "cucumber-js --tags @regression"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.3.1",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
